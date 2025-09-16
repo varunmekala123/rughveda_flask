@@ -1,0 +1,194 @@
+{% extends "base.html" %}
+{% block title %}Home{% endblock %}
+
+{% block content %}
+<!-- Carousel -->
+<div id="civilCarousel" class="carousel slide" data-bs-ride="carousel">
+  <div class="carousel-inner">
+    <div class="carousel-item active">
+      <img src="{{ url_for('static', filename='images/bg1.jpg') }}" class="d-block w-100 carousel-img" alt="Structural Engineering">
+      <div class="carousel-caption custom-caption">
+        <h2>Structural Engineering</h2>
+        <p>Innovative and reliable structural solutions for modern projects.</p>
+      </div>
+    </div>
+    <div class="carousel-item">
+      <img src="{{ url_for('static', filename='images/bg3.jpg') }}" class="d-block w-100 carousel-img" alt="Project Management">
+      <div class="carousel-caption custom-caption">
+        <h2>Project Management</h2>
+        <p>Efficient planning, execution, and delivery of civil works.</p>
+      </div>
+    </div>
+    <div class="carousel-item">
+      <img src="{{ url_for('static', filename='images/bg2.jpg') }}" class="d-block w-100 carousel-img" alt="Infrastructure Development">
+      <div class="carousel-caption custom-caption">
+        <h2>Infrastructure Development</h2>
+        <p>Building the future with sustainable infrastructure solutions.</p>
+      </div>
+    </div>
+  </div>
+
+  <button class="carousel-control-prev" type="button" data-bs-target="#civilCarousel" data-bs-slide="prev">
+    <span class="carousel-control-prev-icon"></span>
+  </button>
+  <button class="carousel-control-next" type="button" data-bs-target="#civilCarousel" data-bs-slide="next">
+    <span class="carousel-control-next-icon"></span>
+  </button>
+</div>
+
+<!-- About Section -->
+<section class="About my-5" id="about">
+  <div class="container">
+    <div class="text-center mb-5">
+      <h1>About <span class="text-primary">Rughveda</span></h1>
+      <hr class="w-25 m-auto" />
+    </div>
+    <div class="row align-items-center">
+      <div class="col-md-6">
+        <h1>Who We Are</h1>
+        <p>
+          Rughveda engineering offers civil engineering and structural design
+          services throughout INDIA. Known for tunneling and emergency projects,
+          we have been trusted for over 40 years for collaboration and expertise.
+        </p>
+
+        <!-- Accordion -->
+        <div class="accordion mt-3" id="aboutAccordion">
+          <div class="accordion-item">
+            <h2 class="accordion-header" id="headingOne">
+              <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#collapseOne">
+                Our Vision
+              </button>
+            </h2>
+            <div id="collapseOne" class="accordion-collapse collapse show" data-bs-parent="#aboutAccordion">
+              <div class="accordion-body">
+                To deliver innovative, safe, and sustainable civil solutions across India.
+                To deliver innovative, safe, and sustainable civil solutions across India.
+              </div>
+            </div>
+          </div>
+          <div class="accordion-item">
+            <h2 class="accordion-header" id="headingTwo">
+              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseTwo">
+                Our Mission
+              </button>
+            </h2>
+            <div id="collapseTwo" class="accordion-collapse collapse" data-bs-parent="#aboutAccordion">
+              <div class="accordion-body">
+                To provide cost-effective and reliable engineering services while ensuring quality and safety.
+                To provide cost-effective and reliable engineering services while ensuring quality and safety.
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-6 text-center">
+        <img src="{{ url_for('static', filename='images/bg5.jpg') }}" class="img-fluid rounded shadow-lg" alt="About Rughveda">
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Team Section -->
+<section class="team my-5" id="team">
+  <div class="container">
+    <div class="text-center mb-5">
+      <h1>Meet Our <span class="text-primary">Team</span></h1>
+      <hr class="w-25 m-auto" />
+    </div>
+
+    <div class="row mb-4 align-items-center">
+      <div class="col-md-3 text-center">
+        <img src="{{ url_for('static', filename='images/Steve.png') }}" class="img-fluid rounded-circle shadow" alt="Steven Wood" />
+      </div>
+      <div class="col-md-9">
+        <h3>Steven Wood</h3>
+        <h6 class="text-muted">Founder & CEO</h6>
+        <p>
+          Visionary leader with 15+ years of experience in civil and structural engineering
+          Visionary leader with 15+ years of experience in civil and structural engineering
+          Visionary leader with 15+ years of experience in civil and structural engineering
+        </p>
+      </div>
+    </div>
+
+    <div class="row mb-4 align-items-center">
+      <div class="col-md-3 text-center">
+        <img src="{{ url_for('static', filename='images/Ranadhev.png') }}" class="img-fluid rounded-circle shadow" alt="Ranadhev" />
+      </div>
+      <div class="col-md-9">
+        <h3>Ranadhev</h3>
+        <h6 class="text-muted">Lead Structural Engineer</h6>
+        <p>
+          Expert in tunnel design and emergency engineering projects
+          Expert in tunnel design and emergency engineering projects
+          Expert in tunnel design and emergency engineering projects
+        </p>
+      </div>
+    </div>
+
+    <div class="row mb-4 align-items-center">
+      <div class="col-md-3 text-center">
+        <img src="{{ url_for('static', filename='images/Arjun.png') }}" class="img-fluid rounded-circle shadow" alt="Arjun Verma" />
+      </div>
+      <div class="col-md-9">
+        <h3>Arjun Verma</h3>
+        <h6 class="text-muted">Project Manager</h6>
+        <p>
+          Skilled in managing large-scale infrastructure projects with efficiency
+          Skilled in managing large-scale infrastructure projects with efficiency
+          Skilled in managing large-scale infrastructure projects with efficiency
+        </p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Services Section -->
+<section class="services py-5" id="services">
+  <div class="container py-4">
+    <div class="text-center mb-5">
+      <h1>Our <span class="text-primary">Services</span></h1>
+      <hr class="w-25 m-auto" />
+    </div>
+    <div class="row row-cols-1 row-cols-md-3 g-4">
+      <div class="col">
+        <div class="card h-100 shadow-lg border-0">
+          <img src="{{ url_for('static', filename='images/structural.jpg') }}" class="card-img-top img-fluid" alt="Structural Design" style="height:250px; object-fit:cover;">
+          <div class="card-body d-flex flex-column">
+            <h5 class="card-title">Structural Design</h5>
+            <p class="card-text">Supporting text about Structural DesignSupporting text about Structural DesignSupporting text about Structural Design</p>
+            <button class="btn btn-primary w-100 mt-auto">Book Now!</button>
+          </div>
+        </div>
+      </div>
+      <div class="col">
+        <div class="card h-100 shadow-lg border-0">
+          <img src="{{ url_for('static', filename='images/consultancy.jpg') }}" class="card-img-top img-fluid" alt="Consultancy" style="height:250px; object-fit:cover;">
+          <div class="card-body d-flex flex-column">
+            <h5 class="card-title">Consultancy</h5>
+            <p class="card-text">Supporting text about ConsultancySupporting text about Structural DesignSupporting text about Structural Design</p>
+            <button class="btn btn-primary w-100 mt-auto">Book Now!</button>
+          </div>
+        </div>
+      </div>
+      <div class="col">
+        <div class="card h-100 shadow-lg border-0">
+          <img src="{{ url_for('static', filename='images/infrasture.jpg') }}" class="card-img-top img-fluid" alt="Infrastructures" style="height:250px; object-fit:cover;">
+          <div class="card-body d-flex flex-column">
+            <h5 class="card-title">Infrastructures</h5>
+            <p class="card-text">Supporting text about InfrastructuresSupporting text about Structural DesignSupporting text about Structural Design</p>
+            <button class="btn btn-primary w-100 mt-auto">Book Now!</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Footer -->
+<footer class="bg-dark text-white text-center py-3">
+  <p>&copy; 2025 RughVeda. All rights reserved.</p>
+</footer>
+{% endblock %}
